@@ -1,0 +1,32 @@
+依赖文档
+
+2. 运行环境要求
+- 操作系统：Windows 10 或以上（当前项目在 Windows 环境完成开发与测试）
+- Python 版本：3.8 及以上
+- 图形界面支持：系统需具备 Tk 图形库（常规 Python 安装通常已内置 tkinter）
+
+3. 依赖库清单
+本项目不依赖第三方包，仅使用 Python 标准库。
+
+标准库模块如下：
+- tkinter：图形界面
+- json：任务数据序列化与持久化
+- datetime：时间解析、提醒判断、延期计算
+- pathlib：跨目录路径处理
+- re：时间输入格式识别
+
+4. 虚拟环境配置（推荐）
+在项目根目录执行：
+
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python --version
+
+5. 运行方式
+在 PowerShell 中执行：
+
+Set-Location d:/软件工程/lab1; d:/软件工程/.venv/Scripts/python.exe src/todo_manager.py
+
+如果使用系统 Python，也可执行：
+
+python src/todo_manager.py
